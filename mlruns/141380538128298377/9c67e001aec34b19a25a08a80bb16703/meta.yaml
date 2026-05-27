@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Naga Pradyumna/Downloads/ML Ops Assignment 1/heart-disease-mlops/mlruns/141380538128298377/9c67e001aec34b19a25a08a80bb16703/artifacts
+end_time: 1779878324854
+entry_point_name: ''
+experiment_id: '141380538128298377'
+lifecycle_stage: active
+run_id: 9c67e001aec34b19a25a08a80bb16703
+run_name: Logistic_Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779878313383
+status: 3
+tags: []
+user_id: Naga Pradyumna

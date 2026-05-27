@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/Naga Pradyumna/Downloads/ML Ops Assignment 1/heart-disease-mlops/mlruns/141380538128298377/models/m-a49ed55d8f174572ae29a4a3af905556/artifacts
+creation_timestamp: 1779877620474
+experiment_id: '141380538128298377'
+last_updated_timestamp: 1779877631298
+model_id: m-a49ed55d8f174572ae29a4a3af905556
+model_type: null
+name: model
+source_run_id: 4c6fbdc426a043a2a8ede1f499326d0a
+status: 2
+status_message: null

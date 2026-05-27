@@ -1,0 +1,8 @@
+artifact_location: file:C:/Users/Naga Pradyumna/Downloads/ML Ops Assignment 1/heart-disease-mlops/mlruns/141380538128298377
+creation_time: 1779877619752
+experiment_id: '141380538128298377'
+last_update_time: 1779877619752
+lifecycle_stage: active
+name: Heart_Disease_Prediction
+trace_location: null
+workspace: default

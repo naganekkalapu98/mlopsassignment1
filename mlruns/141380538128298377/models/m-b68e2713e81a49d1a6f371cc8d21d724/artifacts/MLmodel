@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Naga Pradyumna/Downloads/ML Ops Assignment 1/heart-disease-mlops/mlruns/141380538128298377/models/m-b68e2713e81a49d1a6f371cc8d21d724/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-b68e2713e81a49d1a6f371cc8d21d724
+model_size_bytes: 1681
+model_uuid: m-b68e2713e81a49d1a6f371cc8d21d724
+prompts: null
+run_id: 9c67e001aec34b19a25a08a80bb16703
+utc_time_created: '2026-05-27 10:38:33.695794'
